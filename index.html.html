@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Francis | Web Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: #020617;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #38bdf8;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #38bdf8;
+      color: #020617;
+      padding: 5px 10px;
+      margin: 5px;
+      border-radius: 5px;
+      font-size: 0.9rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px;
+      border: none;
+      background: #38bdf8;
+      color: #020617;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Francis</h1>
+  <p>I am a web developer focused on building fast, responsive, and user-friendly applications. I turn ideas into reliable digital solutions.</p>
+</header>
+
+<section>
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>Smart Traffic System</h3>
+      <p><strong>Tech Stack:</strong> HTML, CSS, JS</p>
+      <p><strong>Problem:</strong> Traffic congestion due to fixed signals.</p>
+      <p><strong>Solution:</strong> Built a system that adjusts traffic lights dynamically.</p>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p><strong>Tech Stack:</strong> HTML, CSS</p>
+      <p><strong>Problem:</strong> Need for personal branding.</p>
+      <p><strong>Solution:</strong> Created a responsive professional portfolio.</p>
+    </div>
+
+    <div class="card">
+      <h3>IoT Monitoring System</h3>
+      <p><strong>Tech Stack:</strong> Arduino, Sensors</p>
+      <p><strong>Problem:</strong> Lack of real-time monitoring.</p>
+      <p><strong>Solution:</strong> Developed a system for real-time data tracking.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Git</span>
+    <span>Responsive Design</span>
+  </div>
+</section>
+
+<section>
+  <h2>Contact Me</h2>
+  <form onsubmit="handleSubmit(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Francis | Web Portfolio</p>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    alert("Message sent! (Connect this to Cloudflare Worker for full functionality)");
+  }
+</script>
+
+</body>
+</html>
